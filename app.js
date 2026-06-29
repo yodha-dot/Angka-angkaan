@@ -8,7 +8,7 @@ function cekAngka() {
         hasil = "Satuan";
     } 
     else if (number === 85) {
-        hasil = "IQ Yeja Arap 😎";
+        hasil = "Iq anu";
     } 
     else if (number < 100) {
         hasil = "Puluhan";
